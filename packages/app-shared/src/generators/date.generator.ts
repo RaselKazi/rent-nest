@@ -18,5 +18,5 @@ export const generateRandomDates = (count: number): string[] => {
     throw new Error("Count must be a non-negative integer.");
   }
 
-  return Array.from({ length: count }, () => generateRandomDate()).sort();
+  return Array.from({ length: count }, () => generateRandomDate());
 };

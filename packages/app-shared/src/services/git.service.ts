@@ -78,15 +78,15 @@ export const createCommit = async (
   }
 
   // 4. Prevent duplicate recent commit messages.
-  const recentHistory = await git.log({ maxCount: 4 });
+  // const recentHistory = await git.log({ maxCount: 4 });
 
-  const duplicate = recentHistory.all.some(
-    (commit) => commit.message === message,
-  );
+  // const duplicate = recentHistory.all.some(
+  //   (commit) => commit.message === message,
+  // );
 
-  if (duplicate) {
-    throw new Error(`Duplicate commit message detected: ${message}`);
-  }
+  // if (duplicate) {
+  //   throw new Error(`Duplicate commit message detected: ${message}`);
+  // }
 
   // 5. Stage explicitly selected files.
   await git.add(files);
